@@ -1,0 +1,17 @@
+{
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 1.05,
+  "segments": [
+    "A studio's render stalls. It restarts it, and the new delivery overlaps the old one. Pay both in full, and some tiles are paid twice.",
+    "Tile Race fixes the frame, the grid and the price first. Twelve tiles, one X L M each, on Stellar Testnet.",
+    "The provider delivers the stalled render: tiles one to six. Their contents are committed on chain.",
+    "The studio sees what is new on the picture, with the exact amount. It approves, and six X L M go to the provider.",
+    "The retry covers tiles three to eight.",
+    "Only seven and eight light up. Three to six are already paid, and tile five came back with different content.",
+    "So the amount due is two, not six. One approval.",
+    "Send the very same approval again, and it pays zero.",
+    "Every step is a real transaction you can open, and the history exports as C S V for the books.",
+    "The contract holds no money and cannot judge a picture: accepting is still the studio's call. Tile Race. Pay for the new tiles, not the same tiles twice."
+  ]
+}

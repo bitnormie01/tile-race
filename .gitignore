@@ -1,0 +1,11 @@
+target/
+node_modules/
+dist/
+test_snapshots/
+test-results/
+playwright-report/
+demo-output/
+.env
+.keys/
+.claude/
+*.log

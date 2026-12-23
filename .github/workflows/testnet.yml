@@ -1,0 +1,30 @@
+# The whole story against live Testnet, in a script and in a browser. Kept apart
+# from CI so that a Friendbot or RPC outage does not read as broken code.
+name: Testnet end to end
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  e2e:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: web
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - run: npm ci
+      - run: npm run testnet
+      - run: npx playwright install --with-deps chromium
+      - run: npm run e2e
