@@ -1,0 +1,84 @@
+{
+  "title": "Tile Race",
+  "baseUrl": "https://bitnormie01.github.io/tile-race/",
+  "viewport": {
+    "width": 1360,
+    "height": 765
+  },
+  "layout": "framed",
+  "targetSeconds": 90,
+  "disclosures": [
+    "Public Stellar Testnet examples and prior results",
+    "synthetic voice Kokoro af_heart",
+    "no sped-up footage"
+  ],
+  "scenes": [
+    {
+      "id": "s0",
+      "title": "Tile Race",
+      "minSeconds": 6.1,
+      "retakes": 3,
+      "sentences": [
+        "A render stalled halfway through, but the second invoice looks just as big."
+      ]
+    },
+    {
+      "id": "s1",
+      "title": "One frame, two deliveries",
+      "minSeconds": 17.4,
+      "retakes": 3,
+      "sentences": [
+        "Imagine running a small animation studio with a deadline tonight.",
+        "Your provider delivers six tiles before the render stops.",
+        "The retry delivers another six, including four you already bought.",
+        "Which parts should you pay for this time?"
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "Six plus two",
+      "minSeconds": 25.4,
+      "retakes": 3,
+      "sentences": [
+        "Here are the receipts from an earlier run on Stellar Testnet.",
+        "The studio set a price of one lumen per tile.",
+        "The first batch covered tiles one through six, earning six lumens.",
+        "The retry started at three and ended at eight.",
+        "Only seven and eight were new, so the second approval paid two lumens."
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "What counts as new?",
+      "minSeconds": 20.2,
+      "retakes": 3,
+      "sentences": [
+        "The provider can submit a batch, but the studio decides whether to accept it.",
+        "The contract compares the submitted positions with the ones already covered.",
+        "It counts the difference and transfers that amount.",
+        "If payment fails, those positions stay open for another attempt."
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "Who checks the picture?",
+      "minSeconds": 13.2,
+      "retakes": 3,
+      "sentences": [
+        "A shared record answers the billing question.",
+        "The studio still has to inspect the picture before approving the work.",
+        "A tile can be new and still look wrong."
+      ]
+    },
+    {
+      "id": "s5",
+      "title": "Try it yourself",
+      "minSeconds": 5.6,
+      "retakes": 3,
+      "sentences": [
+        "Scan the code to inspect both payments in the Tile Race repository."
+      ]
+    }
+  ],
+  "generatedFrom": "docs/demo/2026-12-24-demo-script.md@sha256:b613de0b8f73699b1e841941bbbe28a72762e98da82a4c33c2d19c85487de48f"
+}
